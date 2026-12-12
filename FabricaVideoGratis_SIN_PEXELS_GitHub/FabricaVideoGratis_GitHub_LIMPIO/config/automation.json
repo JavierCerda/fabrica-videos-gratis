@@ -1,6 +1,6 @@
 {
   "batch_size": 5,
-  "publication_enabled": true,
+  "publication_enabled": false,
   "editorial_version": 3,
   "editorial_generation_version": 5,
   "spacing_minutes": 12,
